@@ -66,16 +66,6 @@ Building a personal portfolio with a containerized, self-hosted deployment pipel
 
 ---
 
-### 🐧 Linux & Developer Experience
-
-#### [Personal Linux Configuration](https://github.com/baris-batur/personal-linux-config)
-
-My reproducible Arch Linux development environment, built on top of Omarchy and customized around my preferred tooling and workflow.
-
-**Tech:** `Arch Linux` `Hyprland` `Shell` `Omarchy`
-
----
-
 ## Tech Stack
 
 ### Platform & Infrastructure
