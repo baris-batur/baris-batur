@@ -4,7 +4,6 @@
 
 I enjoy building systems that developers can rely on, from containerized applications and CI/CD workflows to observability tooling, AI experiments, and full-stack applications.
 
-> I also use Arch, by the way.
 
 ## Featured Work
 
